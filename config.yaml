@@ -1,0 +1,22 @@
+{
+  "model_provider": "ollama",
+  "ollama": {
+    "model": "qwen3:4b-instruct",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout": 60
+  },
+  "minimax": {
+    "api_key": "",
+    "base_url": "https://api.minimax.chat/v1",
+    "model": "MiniMax-Text-01"
+  },
+  "radar": {
+    "cli_path": "E:\\radar-brain\\radar.bat"
+  },
+  "memory": {
+    "db_path": "E:\\radar-brain\\memories\\conversation.db",
+    "state_path": "E:\\radar-brain\\memories\\radar_state.json",
+    "identity_path": "E:\\radar-brain\\memories\\identity.json",
+    "protocol_path": "E:\\radar-brain\\memories\\protocol.json"
+  }
+}

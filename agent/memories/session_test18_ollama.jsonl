@@ -1,0 +1,2 @@
+{"role": "user", "content": "在方位45度进行定方位监视", "timestamp": "2026-04-12T23:46:53.823105"}
+{"role": "assistant", "content": "- 调用 `filter_targets(azimuth_lo=0, azimuth_hi=X)` 进行定向监视。", "timestamp": "2026-04-12T23:46:53.825112"}

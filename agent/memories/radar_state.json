@@ -1,0 +1,10 @@
+{
+  "mode": "search",
+  "antenna_angle": 0.0,
+  "antenna_moving": false,
+  "scan_sector_start": -60.0,
+  "scan_sector_end": 60.0,
+  "prf": 1000,
+  "power_on": false,
+  "tracks": []
+}

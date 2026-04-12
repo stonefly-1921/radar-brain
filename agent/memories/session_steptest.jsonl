@@ -1,0 +1,6 @@
+{"role": "user", "content": "开机并全方位搜索", "timestamp": "2026-04-12T18:09:50.311924"}
+{"role": "user", "content": "先停转，然后对1号目标进行跟踪", "timestamp": "2026-04-12T18:11:29.406821"}
+{"role": "user", "content": "对1号目标进行识别", "timestamp": "2026-04-12T18:12:15.908135"}
+{"role": "assistant", "content": "当前无跟踪目标，无法执行识别。", "timestamp": "2026-04-12T18:12:15.908135"}
+{"role": "user", "content": "当前有哪些类型的已识别目标?", "timestamp": "2026-04-12T18:12:22.003537"}
+{"role": "assistant", "content": "当前无跟踪目标，无法执行识别。", "timestamp": "2026-04-12T18:12:22.003537"}

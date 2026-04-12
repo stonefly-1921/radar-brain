@@ -1,0 +1,38 @@
+{
+  "plan_id": "33e38b4d-ab7d-4e50-ba6a-217c08ef1069",
+  "created_at": "2026-04-12T00:30:18.123150",
+  "updated_at": "2026-04-12T00:30:18.127573",
+  "plan_steps": [
+    {
+      "step_id": "get_tracks",
+      "params": {}
+    },
+    {
+      "step_id": "set_mode"
+    },
+    {
+      "step_id": "set_steer",
+      "params": {
+        "azimuth_deg": 24.52,
+        "elevation_deg": 1.83
+      }
+    },
+    {
+      "step_id": "tas_engage",
+      "params": {
+        "track_id": 2,
+        "data_rate": 1
+      }
+    }
+  ],
+  "step_results": [
+    {
+      "step_id": "get_tracks",
+      "status": "success",
+      "timestamp": "2026-04-12T00:30:18.126921",
+      "data": "当前无跟踪目标。"
+    }
+  ],
+  "completed": false,
+  "can_resume": true
+}

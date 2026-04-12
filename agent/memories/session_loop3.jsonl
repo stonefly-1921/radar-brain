@@ -1,0 +1,4 @@
+{"role": "user", "content": "全方位搜索", "timestamp": "2026-04-12T23:14:45.015471"}
+{"role": "assistant", "content": "[FAIL] 当前雷达处于关机状态，无法执行该操作。请先执行「开机」指令开启雷达。", "timestamp": "2026-04-12T23:14:45.015471"}
+{"role": "user", "content": "全方位搜索", "timestamp": "2026-04-12T23:14:47.085161"}
+{"role": "assistant", "content": "[FAIL] 当前雷达处于关机状态，无法执行该操作。请先执行「开机」指令开启雷达。", "timestamp": "2026-04-12T23:14:47.085161"}

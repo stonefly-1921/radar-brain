@@ -1,0 +1,21 @@
+{
+  "model_provider": "ollama",
+  "ollama": {
+    "model": "qwen3:4b-instruct",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout": 60
+  },
+  "minimax": {
+    "api_key": "sk-cp-8BE1wiUugd-zZzIv4Zog8jluRsfL2Esdl6E3d1NudNSXMgaHEvqYySyJpN-UWfJ1B3SHtuc7lFWYqabiiz_VK-seQm-p4U50gFRDHbXJSvc0Dvvcl6XNqh4",
+    "base_url": "https://api.minimaxi.com/anthropic/v1",
+    "model": "MiniMax-M2.7",
+    "timeout": 120
+  },
+  "radar": {
+    "cli_path": "/root/.openclaw/agents/radar-brain/agent/radar_cli/radar_simulator.py"
+  },
+  "memory": {
+    "conversation_path": "/root/.openclaw/agents/radar-brain/agent/memories/conversation.jsonl",
+    "state_path": "/root/.openclaw/agents/radar-brain/agent/memories/radar_state.json"
+  }
+}

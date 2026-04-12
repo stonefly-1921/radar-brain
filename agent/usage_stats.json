@@ -1,0 +1,888 @@
+{
+  "turns": [
+    {
+      "input_tokens": 1300,
+      "output_tokens": 541,
+      "total_tokens": 1841,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T08:50:55.876885",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 1846,
+      "output_tokens": 450,
+      "total_tokens": 2296,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T08:51:34.702016",
+      "command": "对F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 2942,
+      "output_tokens": 394,
+      "total_tokens": 3336,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T08:51:46.371021",
+      "command": "对F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 2944,
+      "output_tokens": 672,
+      "total_tokens": 3616,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T08:52:07.703443",
+      "command": "对F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 2928,
+      "output_tokens": 472,
+      "total_tokens": 3400,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T08:52:19.702955",
+      "command": "对F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 1294,
+      "output_tokens": 467,
+      "total_tokens": 1761,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T09:07:20.706310",
+      "command": "对F22目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 1303,
+      "output_tokens": 710,
+      "total_tokens": 2013,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T09:07:48.069808",
+      "command": "对F22目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 14830,
+      "output_tokens": 511,
+      "total_tokens": 15341,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:01:14.758035",
+      "command": "对F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 16195,
+      "output_tokens": 447,
+      "total_tokens": 16642,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:01:34.763937",
+      "command": "对F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 18911,
+      "output_tokens": 846,
+      "total_tokens": 19757,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:02:08.012888",
+      "command": "对F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 41010,
+      "output_tokens": 570,
+      "total_tokens": 41580,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:03:22.012584",
+      "command": "对F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 51047,
+      "output_tokens": 697,
+      "total_tokens": 51744,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:04:04.231163",
+      "command": "对F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 1292,
+      "output_tokens": 476,
+      "total_tokens": 1768,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:21:49.239360",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 1292,
+      "output_tokens": 436,
+      "total_tokens": 1728,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:24:09.253661",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 1292,
+      "output_tokens": 697,
+      "total_tokens": 1989,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:27:41.020057",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 1292,
+      "output_tokens": 735,
+      "total_tokens": 2027,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:30:09.425632",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 59578,
+      "output_tokens": 564,
+      "total_tokens": 60142,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:47:15.524056",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 3087,
+      "output_tokens": 387,
+      "total_tokens": 3474,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:52:07.935273",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 6468,
+      "output_tokens": 562,
+      "total_tokens": 7030,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:52:51.812350",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 10196,
+      "output_tokens": 593,
+      "total_tokens": 10789,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:53:21.817310",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 14364,
+      "output_tokens": 672,
+      "total_tokens": 15036,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:53:43.024076",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 19740,
+      "output_tokens": 625,
+      "total_tokens": 20365,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T10:54:29.517898",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 3636,
+      "output_tokens": 459,
+      "total_tokens": 4095,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T11:11:37.693695",
+      "command": "对1号目标进行TAS跟踪数据率1赫兹"
+    },
+    {
+      "input_tokens": 3896,
+      "output_tokens": 573,
+      "total_tokens": 4469,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T11:20:00.181400",
+      "command": "TAS跟踪1号目标，数据率1Hz"
+    },
+    {
+      "input_tokens": 10916,
+      "output_tokens": 491,
+      "total_tokens": 11407,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T11:21:04.232796",
+      "command": "TAS跟踪1号目标，数据率1Hz"
+    },
+    {
+      "input_tokens": 3218,
+      "output_tokens": 640,
+      "total_tokens": 3858,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T12:42:10.860248",
+      "command": "识别1号目标"
+    },
+    {
+      "input_tokens": 3077,
+      "output_tokens": 774,
+      "total_tokens": 3851,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T13:14:09.805386",
+      "command": "识别1号目标"
+    },
+    {
+      "input_tokens": 11992,
+      "output_tokens": 554,
+      "total_tokens": 12546,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T13:25:45.145374",
+      "command": "对1号目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 16114,
+      "output_tokens": 516,
+      "total_tokens": 16630,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T13:33:39.314733",
+      "command": "请对所有F22目标进行TAS跟踪"
+    },
+    {
+      "input_tokens": 18634,
+      "output_tokens": 758,
+      "total_tokens": 19392,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T13:34:15.855487",
+      "command": "请对第一象限的目标转跟踪"
+    },
+    {
+      "input_tokens": 7873,
+      "output_tokens": 580,
+      "total_tokens": 8453,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T14:04:30.288200",
+      "command": "请对第一象限的目标转跟踪"
+    },
+    {
+      "input_tokens": 3622,
+      "output_tokens": 624,
+      "total_tokens": 4246,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T14:10:38.089126",
+      "command": "请对第一象限的目标转跟踪"
+    },
+    {
+      "input_tokens": 1289,
+      "output_tokens": 386,
+      "total_tokens": 1675,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T14:18:10.027913",
+      "command": "退出1号目标的TAS跟踪"
+    },
+    {
+      "input_tokens": 3758,
+      "output_tokens": 492,
+      "total_tokens": 4250,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T14:18:51.311283",
+      "command": "请对第一象限的目标转跟踪"
+    },
+    {
+      "input_tokens": 2109,
+      "output_tokens": 1182,
+      "total_tokens": 3291,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T14:18:54.545418",
+      "command": "退出1号目标的TAS跟踪"
+    },
+    {
+      "input_tokens": 1291,
+      "output_tokens": 578,
+      "total_tokens": 1869,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T16:40:14.875825",
+      "command": "帮我找方位30度到90度之间的目标"
+    },
+    {
+      "input_tokens": 1292,
+      "output_tokens": 611,
+      "total_tokens": 1903,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T16:40:57.343568",
+      "command": "找第一象限的TAS跟踪目标"
+    },
+    {
+      "input_tokens": 1530,
+      "output_tokens": 353,
+      "total_tokens": 1883,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:03:11.364721",
+      "command": "哪些目标在方位30度到90度之间？"
+    },
+    {
+      "input_tokens": 4405,
+      "output_tokens": 347,
+      "total_tokens": 4752,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:04:02.895545",
+      "command": "帮我找方位30度到90度之间的目标"
+    },
+    {
+      "input_tokens": 1530,
+      "output_tokens": 380,
+      "total_tokens": 1910,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:05:45.002678",
+      "command": "帮我找方位30度到90度之间的目标"
+    },
+    {
+      "input_tokens": 1527,
+      "output_tokens": 409,
+      "total_tokens": 1936,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:06:02.671640",
+      "command": "找12点钟到3点钟方向的目标"
+    },
+    {
+      "input_tokens": 1525,
+      "output_tokens": 315,
+      "total_tokens": 1840,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:06:12.929728",
+      "command": "有哪些目标？"
+    },
+    {
+      "input_tokens": 1527,
+      "output_tokens": 269,
+      "total_tokens": 1796,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:06:23.340947",
+      "command": "找北偏东45度以内的目标"
+    },
+    {
+      "input_tokens": 1527,
+      "output_tokens": 468,
+      "total_tokens": 1995,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:07:16.359939",
+      "command": "找所有TWS跟踪的目标"
+    },
+    {
+      "input_tokens": 1528,
+      "output_tokens": 350,
+      "total_tokens": 1878,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:07:37.206670",
+      "command": "找第一象限距离200公里以上的目标"
+    },
+    {
+      "input_tokens": 4543,
+      "output_tokens": 350,
+      "total_tokens": 4893,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:09:32.113401",
+      "command": "帮我找方位30度到90度之间的目标"
+    },
+    {
+      "input_tokens": 6397,
+      "output_tokens": 356,
+      "total_tokens": 6753,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:09:53.614185",
+      "command": "找北偏东45度以内的目标"
+    },
+    {
+      "input_tokens": 7062,
+      "output_tokens": 423,
+      "total_tokens": 7485,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:10:12.317565",
+      "command": "找第一象限的TAS跟踪目标"
+    },
+    {
+      "input_tokens": 9055,
+      "output_tokens": 287,
+      "total_tokens": 9342,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:10:32.818462",
+      "command": "找高度5公里到12公里的目标"
+    },
+    {
+      "input_tokens": 9713,
+      "output_tokens": 447,
+      "total_tokens": 10160,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:10:50.780734",
+      "command": "找所有TWS跟踪的目标"
+    },
+    {
+      "input_tokens": 1768,
+      "output_tokens": 467,
+      "total_tokens": 2235,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:15:57.669340",
+      "command": "找第一象限的TWS目标"
+    },
+    {
+      "input_tokens": 1764,
+      "output_tokens": 256,
+      "total_tokens": 2020,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:42:36.313581",
+      "command": "找8公里以下的目标"
+    },
+    {
+      "input_tokens": 1772,
+      "output_tokens": 296,
+      "total_tokens": 2068,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:45:50.307952",
+      "command": "找方位20度到60度，距离100到250公里的目标"
+    },
+    {
+      "input_tokens": 1768,
+      "output_tokens": 523,
+      "total_tokens": 2291,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T17:46:03.972824",
+      "command": "找高度6公里以上、距离200公里以内的目标"
+    },
+    {
+      "input_tokens": 3278,
+      "output_tokens": 816,
+      "total_tokens": 4094,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T18:47:07.571315",
+      "command": "重点关注第一象限，有目标起批及时通报"
+    },
+    {
+      "input_tokens": 5698,
+      "output_tokens": 393,
+      "total_tokens": 6091,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T18:47:32.519626",
+      "command": "第一象限有哪些目标"
+    },
+    {
+      "input_tokens": 1771,
+      "output_tokens": 556,
+      "total_tokens": 2327,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-10T18:53:55.565259",
+      "command": "重点关注第一象限，有目标起批及时上报"
+    },
+    {
+      "input_tokens": 4224,
+      "output_tokens": 500,
+      "total_tokens": 4724,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T10:42:41.022836",
+      "command": "目前起批了哪些目标"
+    },
+    {
+      "input_tokens": 6479,
+      "output_tokens": 227,
+      "total_tokens": 6706,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T10:43:02.581793",
+      "command": "第一象限有哪些目标？"
+    },
+    {
+      "input_tokens": 54638,
+      "output_tokens": 384,
+      "total_tokens": 55022,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T10:55:14.793256",
+      "command": "第一象限有哪些目标"
+    },
+    {
+      "input_tokens": 80194,
+      "output_tokens": 259,
+      "total_tokens": 80453,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T11:01:37.725314",
+      "command": "第一象限有哪些目标"
+    },
+    {
+      "input_tokens": 1763,
+      "output_tokens": 220,
+      "total_tokens": 1983,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T11:04:15.574390",
+      "command": "第一象限有哪些目标"
+    },
+    {
+      "input_tokens": 1761,
+      "output_tokens": 318,
+      "total_tokens": 2079,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T11:04:33.410514",
+      "command": "第一象限有哪些目标"
+    },
+    {
+      "input_tokens": 1761,
+      "output_tokens": 312,
+      "total_tokens": 2073,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T11:05:41.779778",
+      "command": "第一象限有哪些目标"
+    },
+    {
+      "input_tokens": 1903,
+      "output_tokens": 458,
+      "total_tokens": 2361,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T11:06:15.677447",
+      "command": "第二象限有哪些目标"
+    },
+    {
+      "input_tokens": 3126,
+      "output_tokens": 355,
+      "total_tokens": 3481,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T11:09:39.816796",
+      "command": "第一象限有哪些目标"
+    },
+    {
+      "input_tokens": 2314,
+      "output_tokens": 200,
+      "total_tokens": 2514,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T11:13:21.566843",
+      "command": "第一象限有哪些目标"
+    },
+    {
+      "input_tokens": 13259,
+      "output_tokens": 365,
+      "total_tokens": 13624,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T11:16:10.817175",
+      "command": "第一象限有哪些目标"
+    },
+    {
+      "input_tokens": 3548,
+      "output_tokens": 308,
+      "total_tokens": 3856,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T11:22:24.399160",
+      "command": "有哪些目标"
+    },
+    {
+      "input_tokens": 3287,
+      "output_tokens": 549,
+      "total_tokens": 3836,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T16:49:37.149440",
+      "command": "对批号一进行TAS跟踪"
+    },
+    {
+      "input_tokens": 1495,
+      "output_tokens": 399,
+      "total_tokens": 1894,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T16:55:08.174734",
+      "command": "把批号一的数据率调整到10Hz"
+    },
+    {
+      "input_tokens": 1493,
+      "output_tokens": 710,
+      "total_tokens": 2203,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T16:55:54.140333",
+      "command": "请对所有目标进行识别，并上报识别结果"
+    },
+    {
+      "input_tokens": 1487,
+      "output_tokens": 213,
+      "total_tokens": 1700,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T16:55:59.691666",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 1630,
+      "output_tokens": 149,
+      "total_tokens": 1779,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T16:56:26.847064",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 1902,
+      "output_tokens": 284,
+      "total_tokens": 2186,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T16:56:41.730178",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 1909,
+      "output_tokens": 1022,
+      "total_tokens": 2931,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T16:57:21.413944",
+      "command": "请对第一象限的目标转跟踪"
+    },
+    {
+      "input_tokens": 1629,
+      "output_tokens": 160,
+      "total_tokens": 1789,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:07:50.298847",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 2178,
+      "output_tokens": 199,
+      "total_tokens": 2377,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:08:09.709097",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 1632,
+      "output_tokens": 160,
+      "total_tokens": 1792,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:11:26.901268",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 2041,
+      "output_tokens": 165,
+      "total_tokens": 2206,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:11:42.279893",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 1631,
+      "output_tokens": 191,
+      "total_tokens": 1822,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:14:34.425683",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 2050,
+      "output_tokens": 197,
+      "total_tokens": 2247,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:14:52.769618",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 1494,
+      "output_tokens": 771,
+      "total_tokens": 2265,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:17:30.273157",
+      "command": "对批号一进行TAS跟踪"
+    },
+    {
+      "input_tokens": 1492,
+      "output_tokens": 518,
+      "total_tokens": 2010,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:18:17.186723",
+      "command": "对批号一进行TAS跟踪"
+    },
+    {
+      "input_tokens": 1494,
+      "output_tokens": 1026,
+      "total_tokens": 2520,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:19:52.608384",
+      "command": "请对所有目标进行识别，并上报识别结果"
+    },
+    {
+      "input_tokens": 1487,
+      "output_tokens": 323,
+      "total_tokens": 1810,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:20:03.685180",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 1629,
+      "output_tokens": 162,
+      "total_tokens": 1791,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:21:55.906611",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 2048,
+      "output_tokens": 410,
+      "total_tokens": 2458,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:22:33.364722",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 1630,
+      "output_tokens": 193,
+      "total_tokens": 1823,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:25:07.445038",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 2050,
+      "output_tokens": 231,
+      "total_tokens": 2281,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:25:21.778293",
+      "command": "对批号一进行识别"
+    },
+    {
+      "input_tokens": 2044,
+      "output_tokens": 213,
+      "total_tokens": 2257,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T17:25:49.373049",
+      "command": "停转"
+    },
+    {
+      "input_tokens": 1712,
+      "output_tokens": 226,
+      "total_tokens": 1938,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:07:24.902547",
+      "command": "对批号一进行识别"
+    },
+    {
+      "input_tokens": 3996,
+      "output_tokens": 225,
+      "total_tokens": 4221,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:15:45.448213",
+      "command": "识别批号二"
+    },
+    {
+      "input_tokens": 1711,
+      "output_tokens": 192,
+      "total_tokens": 1903,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:16:26.994437",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 1711,
+      "output_tokens": 211,
+      "total_tokens": 1922,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:18:13.044158",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 1709,
+      "output_tokens": 168,
+      "total_tokens": 1877,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:26:50.926836",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 1986,
+      "output_tokens": 176,
+      "total_tokens": 2162,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:35:17.178818",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 1985,
+      "output_tokens": 270,
+      "total_tokens": 2255,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:40:04.938924",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 1569,
+      "output_tokens": 490,
+      "total_tokens": 2059,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:50:32.099622",
+      "command": "帮我查一下批号三在哪个方位"
+    },
+    {
+      "input_tokens": 1563,
+      "output_tokens": 343,
+      "total_tokens": 1906,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:56:47.700661",
+      "command": "当前跟踪了多少个目标？"
+    },
+    {
+      "input_tokens": 1561,
+      "output_tokens": 295,
+      "total_tokens": 1856,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T18:57:31.756109",
+      "command": "当前跟踪了多少个目标？"
+    },
+    {
+      "input_tokens": 3352,
+      "output_tokens": 208,
+      "total_tokens": 3560,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T19:15:31.243302",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 3074,
+      "output_tokens": 287,
+      "total_tokens": 3361,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T19:19:41.382607",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 3071,
+      "output_tokens": 215,
+      "total_tokens": 3286,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T19:23:12.183951",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 3078,
+      "output_tokens": 217,
+      "total_tokens": 3295,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T19:24:45.379126",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 1984,
+      "output_tokens": 195,
+      "total_tokens": 2179,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T19:26:40.608685",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 1986,
+      "output_tokens": 216,
+      "total_tokens": 2202,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-11T19:42:21.649131",
+      "command": "识别批号一"
+    },
+    {
+      "input_tokens": 6414,
+      "output_tokens": 544,
+      "total_tokens": 6958,
+      "model": "MiniMax-M2.7",
+      "timestamp": "2026-04-12T00:30:18.113270",
+      "command": "对2号目标进行TAS，跟踪数据率1赫兹"
+    }
+  ],
+  "daily": {
+    "2026-04-10": {
+      "input": 437556,
+      "output": 29803,
+      "total": 467359,
+      "calls": 57
+    },
+    "2026-04-11": {
+      "input": 250750,
+      "output": 16085,
+      "total": 266835,
+      "calls": 50
+    },
+    "2026-04-12": {
+      "input": 6414,
+      "output": 544,
+      "total": 6958,
+      "calls": 1
+    }
+  }
+}
